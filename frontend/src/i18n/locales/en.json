@@ -4,11 +4,47 @@
     "about": "About",
     "presidents": "Past Presidents",
     "members": "Members",
+    "projects": "Projects",
     "aboutUs": "About Us",
     "joinUs": "Join Us",
     "mainLabel": "Main navigation",
     "mobileLabel": "Mobile navigation",
     "toggleLabel": "Toggle navigation"
+  },
+  "projects": {
+    "title": "Member Projects",
+    "website": "Website",
+    "snapshot": "Last recorded GitHub star count",
+    "entries": {
+      "neuroNotes": {
+        "name": "NeuroNotes",
+        "description": "Link Markdown notes in a knowledge graph, view equations and code, and save changes offline."
+      },
+      "garmentAccounting": {
+        "name": "Garment Accounting",
+        "description": "Track piecework by batch on Android, calculate earnings from quantities and rates, and export to Excel."
+      },
+      "resumeGrill": {
+        "name": "Resume Grill",
+        "description": "Keep résumés on your device, tailor each version to a role, and practise likely interview questions."
+      },
+      "associationWebsite": {
+        "name": "DSA Website",
+        "description": "Find news, recruitment updates and members’ notes in the association wiki, or ask the AI assistant."
+      },
+      "taskfoot": {
+        "name": "TaskFoot",
+        "description": "Track memory and disk usage for Windows development tasks and find temporary files left behind."
+      },
+      "resumeGrillAgent": {
+        "name": "RG Agent",
+        "description": "Find roles, review résumés and track each application and its résumé version with DSH or MCP."
+      },
+      "miuMa": {
+        "name": "MIUMA",
+        "description": "A personal blog for development notes and daily life, built with Vue and Nuxt."
+      }
+    }
   },
   "footer": {
     "brandName": "DSA Association",

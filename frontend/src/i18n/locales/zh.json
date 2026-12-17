@@ -4,11 +4,47 @@
     "about": "协会简介",
     "presidents": "历届负责人",
     "members": "优秀成员",
+    "projects": "项目展示",
     "aboutUs": "关于协会",
     "joinUs": "加入我们",
     "mainLabel": "主导航",
     "mobileLabel": "移动端导航",
     "toggleLabel": "展开或收起导航"
+  },
+  "projects": {
+    "title": "成员项目",
+    "website": "访问网站",
+    "snapshot": "GitHub 上次记录的 Star 数",
+    "entries": {
+      "neuroNotes": {
+        "name": "NeuroNotes",
+        "description": "把 Markdown 笔记连成知识图谱，点击节点查看公式和代码，离线时也能保存。"
+      },
+      "garmentAccounting": {
+        "name": "记账星",
+        "description": "在手机上按批次记录加工件数和单价，自动汇总收入，一键导出 Excel 账单。"
+      },
+      "resumeGrill": {
+        "name": "Resume Grill",
+        "description": "在本地管理多份简历，按岗位要求调整经历，针对面试官可能追问的细节做练习。"
+      },
+      "associationWebsite": {
+        "name": "协会官网",
+        "description": "发布协会动态与招新信息，把成员经验和技术资料整理成维基，支持向 AI 助手提问。"
+      },
+      "taskfoot": {
+        "name": "TaskFoot",
+        "description": "追踪 Windows 开发任务的内存和磁盘占用，查看进程退出后留下的临时文件。"
+      },
+      "resumeGrillAgent": {
+        "name": "RG Agent",
+        "description": "通过 DSH 或 MCP 查找岗位、检查简历，记录每次投递用的版本和后续进展。"
+      },
+      "miuMa": {
+        "name": "MIUMA",
+        "description": "用 Vue 和 Nuxt 搭建的个人博客，记录开发笔记和生活随想。"
+      }
+    }
   },
   "footer": {
     "brandName": "数智技术协会",
